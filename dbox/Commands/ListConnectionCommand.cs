@@ -1,9 +1,6 @@
-using System.ComponentModel;
-using Spectre.Console;
 using Spectre.Console.Cli;
-using System.Text.Json;
 
-namespace Commands;
+namespace DBox.Commands;
 
 public class ListConnectionCommandSettings : CommandSettings
 {
