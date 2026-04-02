@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "gm4bxJCwNv0=",
+  "success": true,
+  "projectFilePath": "/Users/hugobianchetti/Develop/dbox/dbox/dbox.csproj",
+  "expectedPackageFiles": [
+    "/Users/hugobianchetti/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.5/microsoft.extensions.dependencyinjection.10.0.5.nupkg.sha512",
+    "/Users/hugobianchetti/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.5/microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512",
+    "/Users/hugobianchetti/.nuget/packages/serilog/4.3.1/serilog.4.3.1.nupkg.sha512",
+    "/Users/hugobianchetti/.nuget/packages/serilog.sinks.console/6.1.1/serilog.sinks.console.6.1.1.nupkg.sha512",
+    "/Users/hugobianchetti/.nuget/packages/spectre.console/0.53.1/spectre.console.0.53.1.nupkg.sha512",
+    "/Users/hugobianchetti/.nuget/packages/spectre.console.cli/0.53.1/spectre.console.cli.0.53.1.nupkg.sha512"
+  ],
+  "logs": []
+}
