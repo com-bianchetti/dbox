@@ -31,3 +31,4 @@
 /Users/hugobianchetti/Develop/dbox/dbox/obj/Debug/net10.0/dbox.pdb
 /Users/hugobianchetti/Develop/dbox/dbox/obj/Debug/net10.0/dbox.genruntimeconfig.cache
 /Users/hugobianchetti/Develop/dbox/dbox/obj/Debug/net10.0/ref/dbox.dll
+/Users/hugobianchetti/Develop/dbox/dbox/bin/Debug/net10.0/Serilog.Sinks.File.dll
